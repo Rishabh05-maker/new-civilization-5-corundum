@@ -190,4 +190,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Sid Meier's Civilization V · Updated 2026-12-17 · Shared under the MIT License*
+*Sid Meier's Civilization V · Updated 2026-12-18 · Shared under the MIT License*
